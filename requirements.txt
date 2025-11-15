@@ -1,0 +1,11 @@
+# GetPdfInfo 项目依赖
+
+# PDF 处理库
+pdfplumber>=0.10.0
+
+# 配置文件解析
+PyYAML>=6.0
+
+# 数据处理（已包含在 pdfplumber 依赖中）
+# pandas 可选，如需要更高级的数据处理功能可取消注释
+# pandas>=2.0.0
